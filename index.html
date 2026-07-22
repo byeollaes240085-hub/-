@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>말랑뽀송 AI 피부 분석</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🤖 말랑뽀송 AI 피부 분석</h1>
+
+    <p>Roboflow 분석 결과와 유분 측정값을 입력하세요.</p>
+
+    <hr>
+
+    <h3>🌓 피부 밝기</h3>
+
+    <input type="radio" id="bright" name="skinTone" value="bright">
+    <label for="bright">밝은 피부</label>
+
+    <input type="radio" id="dark" name="skinTone" value="dark">
+    <label for="dark">어두운 피부</label>
+
+    <br><br>
+
+    <h3>💧 유분 측정값</h3>
+
+    <input type="number" id="oil" placeholder="유분 측정값 입력">
+
+    <hr>
+
+    <h3>🤖 Roboflow 분석 결과</h3>
+
+    <!-- 이마 -->
+    <div class="section">
+
+        <h4>이마</h4>
+
+        <p>여드름 피부</p>
+
+        <input type="radio" id="foreheadAcneYes" name="foreheadAcne" value="yes">
+        <label for="foreheadAcneYes">예</label>
+
+        <input type="radio" id="foreheadAcneNo" name="foreheadAcne" value="no">
+        <label for="foreheadAcneNo">아니오</label>
+
+        <br>
+
+        <p>모공 피부(모공이 넓고 피지분비가 많은 피부)</p>
+
+        <input type="radio" id="foreheadPoreYes" name="foreheadPore" value="yes">
+        <label for="foreheadPoreYes">예</label>
+
+        <input type="radio" id="foreheadPoreNo" name="foreheadPore" value="no">
+        <label for="foreheadPoreNo">아니오</label>
+
+    </div>
+
+    <!-- 왼쪽 볼 -->
+    <div class="section">
+
+        <h4>왼쪽 볼</h4>
+
+        <p>여드름 피부</p>
+
+        <input type="radio" id="leftAcneYes" name="leftAcne" value="yes">
+        <label for="leftAcneYes">예</label>
+
+        <input type="radio" id="leftAcneNo" name="leftAcne" value="no">
+        <label for="leftAcneNo">아니오</label>
+
+        <br>
+
+        <p>모공 피부(모공이 넓고 피지분비가 많은 피부)</p>
+
+        <input type="radio" id="leftPoreYes" name="leftPore" value="yes">
+        <label for="leftPoreYes">예</label>
+
+        <input type="radio" id="leftPoreNo" name="leftPore" value="no">
+        <label for="leftPoreNo">아니오</label>
+
+    </div>
+
+    <!-- 오른쪽 볼 -->
+    <div class="section">
+
+        <h4>오른쪽 볼</h4>
+
+        <p>여드름 피부</p>
+
+        <input type="radio" id="rightAcneYes" name="rightAcne" value="yes">
+        <label for="rightAcneYes">예</label>
+
+        <input type="radio" id="rightAcneNo" name="rightAcne" value="no">
+        <label for="rightAcneNo">아니오</label>
+
+        <br>
+
+        <p>모공 피부(모공이 넓고 피지분비가 많은 피부)</p>
+
+        <input type="radio" id="rightPoreYes" name="rightPore" value="yes">
+        <label for="rightPoreYes">예</label>
+
+        <input type="radio" id="rightPoreNo" name="rightPore" value="no">
+        <label for="rightPoreNo">아니오</label>
+
+    </div>
+
+    <br>
+
+    <button id="analyzeBtn">분석하기</button>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
